@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 004｜Urban Single-Line Journal: pairs a believable, lived-in scene of a city, street, landmark or other theme with a modern line poster distilled from it — thin, precise single lines and clear geometric perspective that keep the skyline, street front, signs or transport recognisable, an orderly rhythm of detail, a theme-specific one-ink or very small palette, and a headline at the top with a subtitle such as the local name, address, coordinates or year, with street text kept accurate. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. The brief is written around a named place or theme, so street, landmark and object photos with clear structure fit best. Use when the user invokes xxd-panel-004 or asks for single-line city posters, modern line-art travel posters or urban brand line drawings from a photo.",
-  "short_description": "城市单线志：把一个真实场景提炼成精准单线、几何透视的收藏级城市线描海报",
+  "short_description": "半幅彩照·单色细线描·展览导览单：把一个真实场景提炼成精准单线、几何透视的收藏级城市线描海报",
   "zh-CN": {
-    "name": "城市单线志",
+    "name": "半幅彩照·单色细线描·展览导览单",
+    "old_name": "城市单线志",
+    "open": "同一幕对半摊开：一边留着实景光影，紧贴着的另一边退成单色细线，只剩轮廓与透视。大标题压在顶上，边角排着小字。",
+    "points": [
+      {
+        "title": "菜盘压重，落盐变轻",
+        "text": "撒盐那张，照片里老手压在暗处显得沉。进了深墨绿线稿，盘里菜肉用密线压重，袖口和袖筒也排满细线，手背和指节却大块露着纸底，落盐点成空心小圆，手和盐粒就轻得像浮在半空。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "拍一个人变成画整条街",
+        "text": "布鲁克林街拍那张，厚黑大衣进了线稿只用几道细线勾出领口和衣边；身后糊成乱码的店招补写成整齐英文，路人和店铺也勾得一样清，整幅画就从拍一个人，变成了画整条街。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "画幅按1:1对半平分，线稿那半得做减法：从原图提一种主色画细线，退掉整片明暗色块，只靠线条疏密和局部排线压重分层次；挡住建筑的前景闲人也按需拿掉。白宫那张就把栏杆前一排游客全清了，两半一边实、一边空，正好错开。",
+    "trick_prompt": "3:4双联海报，画面1:1对半平分，一半留真实场景，另一半用原图主色做单色细线描，留住轮廓与透视，用线条疏密与局部压重做层次，配大标题与坐标。",
+    "when": "立面工整、透视清楚，或动作利落的照片：老饭店、雪路、街口，或正在做饭的日常。",
     "tagline": "把一个真实的城市或地点场景，提炼成精准单线、几何透视的收藏级线描海报。",
     "look": "一边是可信、有生活感的现实场景，另一边从中提炼最好认的天际线、街道立面、招牌节奏、交通设施或人群状态，用纤细准确的单线和清楚的几何透视重新画出，细节有秩序地疏密排开，再加几条水平线或纵向构成线。颜色按主题自己的气候、光线和材料来定，多是单色印刷感或极少几种颜色，靠线的疏密和局部压重做出层次。顶部有醒目的主标题，副标题可以是当地语言的名字、地址、坐标、编号或年份，画面里的街头文字要清楚、拼写正确。",
     "traits": [
