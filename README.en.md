@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 004｜Urban Single-Line Journal
+# XXD Panel 004｜Split Colour Photo · Monochrome Line Drawing · Gallery Guide
 
 **Distils a real city or place scene into a collectible modern poster of precise single lines and clear perspective.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+One scene split evenly in two: one half keeps the real-world light and shadow, while the other is stripped back to a fine monochrome line drawing, leaving only outline and perspective. A large headline sits across the top, with small text set in the corners.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Heavy plate, weightless salt"><br><strong>Heavy plate, weightless salt</strong><br>Look at the salt-sprinkling shot: in the photo, the older person's hand sits in deep shadow and feels heavy. In the deep forest-green monochrome line drawing, dense lines weigh down the meat and veg on the plate, and fine lines fill the cuff and sleeve, yet wide patches of bare paper show across the back of the hand and knuckles. With each falling grain drawn as a tiny hollow circle, the hand and salt feel light enough to float in mid-air.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2089972269724619259"><img src="./assets/examples/sample-04.jpg" alt="From one portrait to the whole street"></a><br><strong>From one portrait to the whole street</strong><br>In the Brooklyn street shot, the monochrome line drawing pares the heavy black coat down to just a few thin lines tracing the collar and edges. Behind the person, the blurred, garbled shop sign is redrawn in neat, crisp lettering, and passers-by and shopfronts get the same clean outline. What starts as a photo of one person turns into a drawing of the whole street.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Split the frame 1:1 into two equal halves, then strip back the drawing half. Pull one dominant colour from the photo for the monochrome line drawing, drop every solid block of light and shadow, and build depth only through line density and tight hatching to add weight in select areas. You can also clear out stray people in the foreground whenever they block the architecture. In the White House piece, an entire row of tourists in front of the railings is cleared away, setting the two halves in neat contrast: one solid and full, the other open and spare.
+
+Copy this line:
+
+> 3:4 diptych poster, split strictly 1:1 into two equal halves: one half keeps the real scene, the other recreates it as a fine monochrome line drawing in the photo's dominant colour, keeping outline and perspective, building depth through line density and selective heavy hatching, finished with a bold headline and coordinates.
+
+**When to use it:** Photos with tidy facades, clear perspective, or crisp movement: an old restaurant, a snowy road, a street corner, or everyday moments of someone cooking.
+
+**Formerly:** Urban Single-Line Journal<br>**Keywords:** Real scenes · Precise single line · Geometric perspective · Theme-specific colour · City branding
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 004 prompt.
 
-- **What it looks like:** One side is a believable, lived-in scene; the other takes its most recognisable skyline, street front, rhythm of signs, transport or people and redraws them in thin, precise single lines with clear geometric perspective, detail spaced in an orderly rhythm and a few horizontal or vertical guide lines. Colour is chosen from the place's own climate, light and materials, usually a one-ink print look or a very small palette, with depth built from line density and a few heavier areas. A clear headline sits at the top, with a subtitle such as the local-language name, an address, coordinates, a number or a year, and any street text in the picture stays legible and correctly spelled.
-- **Keywords:** Real scenes · Precise single line · Geometric perspective · Theme-specific colour · City branding
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

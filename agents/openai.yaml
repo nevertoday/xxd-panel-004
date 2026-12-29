@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-004"
   short_description: "半幅彩照·单色细线描·展览导览单：把一个真实场景提炼成精准单线、几何透视的收藏级城市线描海报"
-  default_prompt: "Use $xxd-panel-004 to turn my photo into Urban Single-Line Journal artwork."
+  default_prompt: "Use $xxd-panel-004 to turn my photo into Split Colour Photo artwork."
 
 policy:
   allow_implicit_invocation: true
